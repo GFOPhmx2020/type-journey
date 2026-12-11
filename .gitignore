@@ -1,0 +1,9 @@
+# 本地完整官方网页存档不随公开仓库分发
+资料/官方史料/*.html
+资料/官方史料/*.txt
+资料/官方史料/download_sources.py
+.qa/
+node_modules/
+*.zip
+Thumbs.db
+.DS_Store

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eee9df">
+  <meta name="description" content="一场关于汉字、王选团队与激光照排的互动旅程。从字盘寻字到数字照排，在五个关卡里印出你的纪念报纸。">
+  <title>字的旅程 — 一个汉字如何走出铅字时代</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./core.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="masthead">
+    <a href="#" id="home" class="brand" aria-label="字的旅程首页"><span class="brand-mark">字</span><span>字的旅程<small>THE JOURNEY OF TYPE</small></span></a>
+    <div class="mast-center">汉字 <span>／</span> 印刷 <span>／</span> 时代</div>
+    <nav aria-label="全局导航"><button class="text-button" id="archive-button">历史档案</button><button class="text-button" id="sources-button">资料来源</button></nav>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="footer"><span>字的旅程 · 从铅到光</span><span>旅程 <span id="archive-count">0/5</span></span><span id="save-status">进度仅保存在此浏览器</span><button class="text-button" id="reset-button">重置旅程</button></footer>
+  <dialog id="info-dialog" aria-labelledby="dialog-title"><div class="dialog-head"><h2 id="dialog-title"></h2><button id="close-dialog" class="close" aria-label="关闭弹窗">×</button></div><div id="dialog-body"></div></dialog>
+  <noscript><p class="noscript">启用 JavaScript 后即可进入印刷工坊。历史资料可从北京大学王选计算机研究所官网查阅。</p></noscript>
+</body>
+</html>

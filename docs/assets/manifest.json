@@ -1,0 +1,44 @@
+[
+  {
+    "file": "prototype-1981.jpg",
+    "source_page": "https://www.icst.pku.edu.cn/xwgg/xwdt/2023/1201844icst1364697.htm",
+    "image_url": "https://www.icst.pku.edu.cn/images/content/2023-02/20230216090029041325.jpg",
+    "date": "1981年",
+    "original_caption": "1981年，汉字激光照排系统原理性样机通过部级鉴定",
+    "publisher": "北京大学王选计算机研究所",
+    "retrieved": "2026-12-11",
+    "modifications": "无；仅浏览器等比显示，未裁切、上色、补画",
+    "use": "用于介绍相关历史事件与研究过程，随图注明来源",
+    "rights": "原页面未标注明确开放许可；权利归原权利人，不宣称公有领域或CC授权",
+    "sha256": "6a80aea6f039faf65a1e8e0cea1da6f66554cd1e39301609256092643431b6ad",
+    "bytes": 206367
+  },
+  {
+    "file": "glyph-manuscript.jpg",
+    "source_page": "https://www.icst.pku.edu.cn/xwgg/xwdt/2023/1201844icst1364697.htm",
+    "image_url": "https://www.icst.pku.edu.cn/images/content/2023-02/20230216090051767492.jpg",
+    "date": "原图注未注明年代",
+    "original_caption": "王选查改汉字字模信息的手稿",
+    "publisher": "北京大学王选计算机研究所",
+    "retrieved": "2026-12-11",
+    "modifications": "无；仅浏览器等比显示，未裁切、上色、补画",
+    "use": "用于介绍相关历史事件与研究过程，随图注明来源",
+    "rights": "原页面未标注明确开放许可；权利归原权利人，不宣称公有领域或CC授权",
+    "sha256": "8a61c257a215a42552ce3473eb1ea61e7e838fa1bc253389af603c1e607e7a9d",
+    "bytes": 279341
+  },
+  {
+    "file": "team-1987.jpg",
+    "source_page": "https://www.icst.pku.edu.cn/xwgg/xwdt/2023/1201844icst1364697.htm",
+    "image_url": "https://www.icst.pku.edu.cn/images/content/2023-02/20230216090234515679.jpg",
+    "date": "1987年7月4日",
+    "original_caption": "1987年7月4日，北大旧图书馆内计算机所机房，王选、陈堃銶与学生们在一起。",
+    "publisher": "北京大学王选计算机研究所",
+    "retrieved": "2026-12-11",
+    "modifications": "无；仅浏览器等比显示，未裁切、上色、补画",
+    "use": "用于介绍相关历史事件与研究过程，随图注明来源",
+    "rights": "原页面未标注明确开放许可；权利归原权利人，不宣称公有领域或CC授权",
+    "sha256": "bab0c95b7e4d4d5b75e8d314ccb4abddb0fa45639bc04b93c8271252354b41de",
+    "bytes": 113576
+  }
+]
